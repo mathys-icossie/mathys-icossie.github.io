@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathys Icossie — Technicien informatique de proximité</title>
+<meta name="description" content="Technicien support en Île-de-France. Expérience à l’ANCV, assistance aux utilisateurs et projets personnels en systèmes et réseaux.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#07182b;--blue:#052041;--muted:#45596b;--orange:#ff8f5a;--line:#d6dfe7;--rust:#aa4217}
+html{scroll-behavior:smooth;scroll-padding-top:18px}
+body{margin:0;color:var(--ink);font:1rem/1.6 'Segoe UI',Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+a:focus-visible,summary:focus-visible{outline:3px solid #0096dc;outline-offset:6px}
+.wrap{width:min(86%,1170px);margin:auto}
+header,.intro,footer{background:#04162c;color:white}
+nav,.brand,.links,.btn,.meta,footer .wrap{display:flex;align-items:center}
+nav{justify-content:space-between;padding:1.55rem 0;border-bottom:1px solid #ffffff25;position:relative;z-index:2}
+.brand{font-weight:700;gap:.7rem;letter-spacing:-.03em;font-size:1.18rem}
+.brand svg{color:var(--orange);width:32px}
+.links{gap:clamp(1.5rem,3vw,3rem);font-size:.96rem}
+.links a:hover,.minor:hover{color:var(--orange)}
+.links .in{border:1px solid #91a2b7;border-radius:7px;padding:.47rem 1rem;display:flex;align-items:center;gap:.6rem}
+.in svg,.btn svg,.meta svg{height:1.2em;width:1.2em}
+.intro{overflow:hidden;background:radial-gradient(ellipse at 87% 45%,#053a66 0%,#04162c 52%)}
+.hero{position:relative;padding:clamp(4.5rem,7vw,6.6rem) 0}
+.portrait{position:absolute;height:92%;width:50%;right:-2.5%;bottom:0;object-fit:cover;object-position:center 8%;mask-image:linear-gradient(to right,transparent,#000 22%,#000 85%,transparent),linear-gradient(to bottom,transparent,#000 9%);mask-composite:intersect}
+.bio{position:relative;width:59%;z-index:1}
+.meta{gap:.6rem;font-weight:600;color:#d4dfec;font-size:.95rem}
+.meta svg{color:var(--orange)}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(2.8rem,6.05vw,5.75rem);letter-spacing:-.064em;line-height:1.06;margin:1.05rem 0 .75rem;font-weight:700}
+h1 span{color:var(--orange)}
+.role{font-size:clamp(1.35rem,2.1vw,1.94rem);letter-spacing:-.035em;font-weight:500;line-height:1.25;color:#fff}
+.lead{max-width:29em;line-height:1.6;color:#c3d1e0;font-size:1.12rem;margin:1.35rem 0 2rem;width:86%}
+.actions{display:flex;align-items:center;gap:2rem}
+.btn{display:inline-flex;justify-content:center;gap:.7em;color:var(--ink);background:var(--orange);border-radius:7px;padding:.85rem 1.4rem;font-weight:650;transition:background .2s}
+.btn:hover{background:#ffad84}
+.minor{font-weight:600;text-decoration:underline;text-underline-offset:6px;text-decoration-color:#9cacc0}
+.section{padding:clamp(3.3rem,6vw,5.6rem) 0}
+.split{display:grid;grid-template-columns:34% 1fr;gap:6%}
+.kicker{font:700 .83rem/1.4 'Segoe UI',Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--rust);display:flex;align-items:center;gap:.75rem;margin-bottom:1rem}
+.kicker:before{content:'';width:30px;height:2px;background:currentColor}
+h2{font-size:clamp(2rem,3.55vw,3.25rem);line-height:1.08;letter-spacing:-.055em}
+h3{font-size:1.48rem;line-height:1.28;letter-spacing:-.03em}
+p,li{color:var(--muted);font-size:1.06rem}
+.dates{font-size:.95rem;margin:.5rem 0 1.35rem;color:#526477}
+strong{color:var(--ink)}
+ul{padding:0;list-style:none;margin:1.4rem 0 0}
+li{padding:.86rem 0 .86rem 1.4rem;position:relative;border-top:1px solid var(--line)}
+li:before{content:'';position:absolute;left:1px;top:1.55rem;height:6px;width:6px;background:#d75a23;border-radius:50%}
+.pale{background:#f1f5f8}
+.projects>p{margin-top:1rem;max-width:43rem}
+.cases{margin-top:2.2rem;border-top:1px solid #bac9d6}
+details{border-bottom:1px solid #bac9d6}
+summary{display:flex;align-items:center;gap:1.6rem;list-style:none;cursor:pointer;padding:1.7rem 0;font-size:clamp(1.2rem,2vw,1.6rem);font-weight:650;letter-spacing:-.03em;line-height:1.3}
+summary::-webkit-details-marker{display:none}
+summary:hover{color:var(--rust)}
+summary>svg{width:37px;flex-shrink:0;color:#144474}
+summary small{display:block;color:var(--muted);font-size:.95rem;font-weight:400;letter-spacing:0;margin-top:.32rem}
+summary:after{content:'+';font-size:1.8rem;line-height:1;display:grid;place-items:center;width:40px;height:40px;flex-shrink:0;margin-left:auto;border:1px solid #bdc9d4;border-radius:50%;font-weight:400}
+details[open] summary:after{content:'−';background:var(--ink);color:white;border-color:var(--ink)}
+.case{max-width:53rem;padding:0 0 2rem calc(37px + 1.6rem)}
+.case p+p,.study p+p{margin-top:.95rem}
+.study h3{margin-bottom:1.15rem}
+.timeline{margin-top:2rem;padding-top:1.6rem;border-top:1px solid var(--line)}
+.timeline .dates{margin-bottom:0}
+footer .wrap{padding:4rem 0;justify-content:space-between;gap:2rem}
+footer h2{font-size:clamp(1.9rem,3vw,2.7rem)}
+footer p{color:#c3d1e0;margin-top:1rem}
+footer .btn{flex-shrink:0}
+@media(max-width:900px){
+.wrap{width:90%}.hero{padding:3.5rem 0}.lead{font-size:1rem}.links{gap:1.35rem}.actions{gap:1.2rem}.portrait{width:48%;right:-2%}.split{grid-template-columns:31% 1fr}
+}
+@media(max-width:740px){
+.wrap{width:88%}nav{padding:1.15rem 0}.links>a:not(.in){display:none}.links .in{padding:.38rem .7rem}.brand{font-size:1.06rem}.brand svg{width:26px}
+.hero{padding:2.4rem 0 0;display:flex;flex-direction:column}.bio{width:100%}h1{font-size:clamp(2rem,10vw,4.4rem);margin:.7rem 0}
+.role{font-size:1.25rem}.lead{width:100%;margin:1rem 0 1.45rem}.portrait{position:relative;order:2;width:100%;height:min(78vw,380px);margin:1rem 0 0;right:auto;object-fit:contain;object-position:center bottom;mask-image:linear-gradient(to right,transparent,#000 17%,#000 83%,transparent),linear-gradient(to bottom,transparent,#000 10%);mask-composite:intersect}
+.actions{font-size:.94rem;flex-wrap:wrap}.btn{padding:.8rem 1.1rem}.split{display:block}.split>div:first-child{margin-bottom:2rem}summary{gap:.9rem;font-size:1.13rem}summary>svg{width:26px}summary:after{width:30px;height:30px;font-size:1.35rem}summary small{font-size:.875rem}.case{padding-left:0}footer .wrap{align-items:flex-start;flex-direction:column}p,li{font-size:1rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.lead{text-wrap:pretty}
+.meta{flex-wrap:wrap}
+.meta .sep{height:1em;border-left:1px solid #7990a7;margin:0 .28rem}
+.quali{font-size:.98rem;color:#ffab81;margin-top:.55rem;font-weight:600}
+.links{gap:clamp(1.1rem,2.4vw,2.25rem)}
+#competences{border-top:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;text-align:left}
+th,td{padding:1rem 1rem 1rem 0;vertical-align:top}
+thead th{font-size:.92rem;color:var(--muted);padding-top:0;border-bottom:2px solid #bac9d6}
+tbody th{width:34%;line-height:1.55}
+tbody tr:not(:last-child){border-bottom:1px solid var(--line)}
+td{color:var(--muted);padding-right:0}
+.projects>p{max-width:48rem}
+.feature{background:var(--ink);color:white;margin:2.5rem 0 0;border-radius:14px;overflow:hidden}
+.feature-main{display:grid;grid-template-columns:1.1fr 1fr;gap:4%;padding:clamp(1.5rem,3.8vw,3rem);align-items:center}
+.feature .kicker{color:#ffac82}
+.feature h3{font-size:clamp(1.6rem,2.65vw,2.5rem);letter-spacing:-.04em}
+.feature p{color:#d0dbe6;margin-top:1.15rem}
+.feature .stack{color:#adc3d9;font-size:.95rem}
+figure{margin:0;min-width:0}figure a{display:block}
+figure img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid #cad6e0}
+figcaption{font-size:.91rem;line-height:1.4;margin-top:.64rem;color:#46576a}
+.feature figcaption{color:#c3d1e0}
+.feature summary{padding:1rem clamp(1.5rem,3.8vw,3rem);border-top:1px solid #3d4d60;color:#ffac82;font-size:1.12rem}
+.feature summary:hover{color:white}
+.feature details{border:none}
+.feature summary:after{width:30px;height:30px;border-color:#7890a8;font-size:1.4rem}
+.feature .full{background:white;color:var(--ink);padding:clamp(1.4rem,3.8vw,3rem)}
+.feature .full p{color:var(--muted);max-width:52rem}
+.full .proofs{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin:2rem 0}
+.proofs img{height:clamp(175px,22vw,280px);object-fit:contain;background:#f1f5f8}
+.proofs figcaption{color:var(--muted)}
+.full a,.study a,.resource a,.case a{color:#0a4977;text-decoration:underline;text-underline-offset:.22em;font-weight:600}
+.full a:hover,.study a:hover,.resource a:hover{color:var(--rust)}
+.full .refs,.resource .refs{font-size:.9rem;line-height:1.85}
+.cases{border-top:none;margin-top:.65rem}
+.resource{margin-top:3rem;padding-top:2.8rem;border-top:1px solid #bac9d6}
+.resource p,.resource h3{margin-bottom:1rem}
+pre{margin:1rem 0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.92rem;line-height:1.7;background:#081e35;padding:1.4rem;color:#e3eff9;border-radius:8px}
+.resource code{font-family:Consolas,monospace}
+.resource>div{min-width:0}
+footer .contact-links{display:flex;flex-wrap:wrap;gap:.8rem 1.8rem;margin-top:1.3rem}footer .minor{overflow-wrap:anywhere}
+footer .wrap{padding-bottom:2.5rem}
+footer .privacy{font-size:.9rem;color:#b1c3d4;display:block;margin:0 auto;padding:1.5rem 0 2rem;border-top:1px solid #3d4d60}
+footer .kicker{color:#ffac82}
+@media(min-width:741px){.hero{padding:clamp(3.2rem,5.5vw,5.5rem) 0}.lead{margin:1.15rem 0 1.65rem}}
+@media(max-width:980px){.links{gap:1rem}.links a[href="#incident"]{display:none}.feature-main{grid-template-columns:1fr 1fr}.split{grid-template-columns:30% 1fr;gap:5%}#competences h2{font-size:1.78rem}}
+@media(max-width:740px){
+nav{position:relative;flex-wrap:wrap;padding-bottom:.9rem}
+.links{display:contents}.links .in{order:1}.links>a:not(.in):not([href="#incident"]){display:block;order:3;font-size:.88rem;margin-top:.95rem}
+nav:before{content:'';order:2;width:100%}
+.feature-main,.full .proofs{grid-template-columns:1fr;gap:1.4rem}
+.feature .proofs img{height:auto}
+.resource.split>div:first-child{margin-bottom:1rem}
+.meta{font-size:.9rem;gap:.45rem}
+thead{position:absolute;clip-path:inset(100%);height:1px;width:1px;overflow:hidden}
+table,tbody,tbody tr,tbody th,tbody td{display:block;width:100%}
+tbody th{padding:.75rem 0 0}tbody td{padding:.1rem 0 .75rem}
+pre{padding:1rem;font-size:.85rem}
+}
+@media(max-width:375px){.links>a:not(.in):not([href="#incident"]){font-size:.79rem}.links .in{font-size:.84rem}.brand{gap:.3rem}}
+</style>
+</head>
+<body id="accueil">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M3 2h18a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Zm2 7v10h3V9H5Zm1.5-4.8a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 1 0 0-3.5ZM10 9v10h3v-5.2c0-2.9 3.5-3.1 3.5 0V19h3v-6.1c0-4.6-4.7-5-6.5-2.6V9Z" fill-rule="evenodd"/></symbol>
+</defs></svg>
+<header><nav class="wrap" aria-label="Navigation principale">
+<a href="#accueil" class="brand"><svg viewBox="0 0 32 28" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m3 5 9 9-9 9M15 23h13"/></svg>Mathys Icossie</a>
+<div class="links"><a href="#experience">Parcours</a><a href="#competences">Compétences</a><a href="#projets">Projets</a><a href="#incident">Cas pratique</a><a href="#contact">Contact</a><a class="in" href="https://www.linkedin.com/in/icossie-support-informatique"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a></div>
+</nav></header>
+<main>
+<div class="intro"><div class="wrap hero">
+<img class="portrait" src="mathys.png" alt="Portrait de Mathys Icossie" width="1254" height="1254" fetchpriority="high">
+<div class="bio">
+<div class="meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>Île-de-France <span class="sep"></span> Support N1/N2</div>
+<h1>Mathys ICOSSIE<span>.</span></h1>
+<p class="role">Technicien informatique de proximité</p>
+<p class="quali">Titre professionnel obtenu en 2026</p>
+<p class="lead">J’assure le support des utilisateurs sous Windows, sur site et à distance. Je présente ici mes projets de laboratoire, mes fiches de dépannage et mes vérifications PowerShell.</p>
+<div class="actions"><a class="btn" href="#projets">Voir mes projets</a><a class="minor" href="#experience">Mon parcours</a></div>
+</div></div></div>
+<section class="wrap section split" id="experience">
+<div><div class="kicker">Parcours</div><h2>Sur le terrain</h2></div>
+<div>
+<h3>Technicien support N1 à l’ANCV</h3>
+<p class="dates">Stage à Sarcelles · Février à avril 2026</p>
+<p>J’ai pris en charge <strong>10 à 15 incidents par jour</strong>. J’intervenais sur place ou à distance pour résoudre des problèmes liés à Windows, à Outlook et aux périphériques.</p>
+<ul>
+<li><strong>Suivi des incidents.</strong> J’ai qualifié les demandes dans GLPI et ISILOG, puis transmis les cas complexes aux équipes N2 et N3.</li>
+<li><strong>Déploiement.</strong> J’ai préparé et déployé au moins 10 postes Windows, intégré les machines au domaine Active Directory et assuré leur suivi dans Intune.</li>
+<li><strong>Accompagnement.</strong> J’ai guidé les utilisateurs pour activer l’authentification multifacteur et rédigé des guides pour le VPN et Workspace.</li>
+</ul>
+<div class="timeline"><h3>Immersion à la mairie de Montgeron</h3><p class="dates">9 et 10 novembre 2026</p><p>J’ai observé le travail d’un administrateur systèmes et réseaux pour préciser mon projet professionnel.</p></div>
+<div class="timeline"><h3>Titre professionnel de technicien informatique de proximité</h3><p class="dates">GRETA GPI2D · Paris · Obtenu en 2026</p></div>
+</div></section>
+<section id="competences" class="wrap section split">
+<div><div class="kicker">Environnement technique</div><h2>Compétences</h2></div>
+<table aria-label="Domaines de compétences et outils"><thead><tr><th scope="col">Domaine</th><th scope="col">Outils et pratiques</th></tr></thead><tbody>
+<tr><th scope="row">Systèmes</th><td>Windows 10 et 11, Windows Server 2025 en laboratoire, VMware Workstation</td></tr>
+<tr><th scope="row">Gestion de parc</th><td>Microsoft Intune, Microsoft Configuration Manager (MECM) en laboratoire, déploiement MSI et EXE</td></tr>
+<tr><th scope="row">Annuaire et accès</th><td>Active Directory, GPO, permissions NTFS, Microsoft Entra ID, MFA et SSO SAML</td></tr>
+<tr><th scope="row">Gestion des tickets</th><td>GLPI, ISILOG, Jira Service Management</td></tr>
+<tr><th scope="row">Assistance à distance</th><td>AnyDesk, TeamViewer, Chrome Remote Desktop</td></tr>
+<tr><th scope="row">Réseau</th><td>TCP/IP, DHCP, DNS, VPN, VLAN et routage inter-VLAN avec Cisco Packet Tracer</td></tr>
+<tr><th scope="row">Scripts</th><td>PowerShell pour vérifier la présence et la version d’un logiciel</td></tr>
+</tbody></table></section>
+<section class="pale" id="projets"><div class="wrap section projects">
+<div class="kicker">Laboratoire personnel</div><h2>Mes projets techniques</h2>
+<article class="feature" id="mecm">
+<div class="feature-main"><div>
+<div class="kicker">Lab MECM · Octobre 2026</div>
+<h3>Déployer 7-Zip sur Windows 11</h3>
+<p>Après l’installation, la désinstallation du paquet MSI échoue avec le code 1605. En comparant les journaux du poste et l’identifiant du produit, je retrouve une erreur de saisie. Une fois l’identifiant corrigé, la console confirme la réussite sur le poste de test.</p>
+<p class="stack">MECM 2509 · Windows Server 2025 · VMware Workstation · PowerShell</p>
+</div><figure><a href="mecm-console.png" target="_blank" rel="noopener" aria-label="Agrandir la capture de la console MECM"><img src="mecm-console.png" loading="lazy" alt="Console MECM avec une désinstallation réussie pour le paquet MSI de 7-Zip 26.04" width="1182" height="805"></a><figcaption>Console du lab après correction du MSI. Cliquer pour agrandir.</figcaption></figure></div>
+<details><summary>Voir les cinq exercices et les captures du lab</summary>
+<div class="full">
+<h3>Du Centre logiciel aux journaux du poste</h3>
+<p>Dans le domaine de test lab.local, LAB-DC01 assure les services Active Directory, DNS et DHCP. LAB-CM01 héberge le site MECM, SQL Server 2022 Developer et le point de distribution. Le regroupement de test contient un seul poste Windows 11, LAB-CLIENT01.</p>
+<ul>
+<li><strong>Installation MSI.</strong> J’ai distribué le paquet 7-Zip 26.04 et proposé son installation dans le Centre logiciel. Le client a détecté le produit à partir de son identifiant MSI.</li>
+<li><strong>Erreur 1605.</strong> J’ai consulté <code>AppEnforce.log</code> et <code>AppIntentEval.log</code> puis comparé le ProductCode renseigné à celui du produit installé. La correction de cet identifiant a résolu l’incident sur ce poste.</li>
+<li><strong>Installation EXE.</strong> J’ai configuré l’installation silencieuse de 7-Zip 26.05 et vérifié la version du fichier avec PowerShell.</li>
+<li><strong>Détection par version.</strong> J’ai remplacé le test de présence de <code>7zFM.exe</code> par un seuil de version fixé à 26.05. Après réévaluation, j’ai contrôlé la détection dans <code>AppDiscovery.log</code>.</li>
+<li><strong>Désinstallation silencieuse.</strong> J’ai rapproché trois résultats obtenus après le retrait de l’EXE. Le fichier était absent, le journal indiquait un code de sortie nul et MECM signalait une opération réussie.</li>
+</ul>
+<div class="proofs">
+<figure><a href="mecm-disponible.png" target="_blank" rel="noopener" aria-label="Agrandir le paramétrage du déploiement"><img src="mecm-disponible.png" alt="Assistant de déploiement avec action Installer et objet Disponible" loading="lazy"></a><figcaption>Installation de l’EXE proposée dans le Centre logiciel.</figcaption></figure>
+<figure><a href="mecm-detection.png" target="_blank" rel="noopener" aria-label="Agrandir la règle initiale"><img src="mecm-detection.png" alt="Règle de détection initiale fondée sur la présence du fichier 7zFM.exe" loading="lazy"></a><figcaption>Règle initiale, avant le passage au contrôle de version.</figcaption></figure>
+</div>
+<p><strong>Limites du test.</strong> J’ai validé la règle sur un seul poste avec la version 26.05. Il reste à vérifier son comportement avec une version inférieure et une version supérieure.</p>
+<p><a href="fiche-mecm.md" download>Télécharger la fiche de diagnostic MECM (.md)</a></p>
+<p class="refs">Microsoft Learn, consulté le 21 décembre 2026 · <a href="https://learn.microsoft.com/fr-fr/intune/configmgr/core/plan-design/hierarchy/log-files">Journaux du client</a> · <a href="https://learn.microsoft.com/fr-fr/windows/win32/msi/error-codes">Codes Windows Installer</a></p>
+</div></details></article>
+<div class="cases">
+<details name="lab"><summary><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="26" height="18" rx="2"/><path d="M10 28h12m-6-6v6M3 17h26"/></svg><span>Mini-domaine Active Directory et dossiers partagés<small>Windows Server · VMware Workstation · GPO · DHCP · DNS · NTFS</small></span></summary>
+<div class="case"><p><strong>Objectif.</strong> Vérifier les droits dont dispose un utilisateur lorsqu’il ouvre un dossier partagé depuis son poste.</p><p><strong>Mise en place.</strong> J’ai configuré DNS et DHCP sur le contrôleur de domaine, intégré un poste Windows et appliqué des stratégies de groupe. J’ai ensuite défini les permissions de partage et les droits NTFS pour les groupes de test.</p><p><strong>Vérification.</strong> J’ai ouvert une session sur le poste client avec les comptes de test pour comparer les accès obtenus aux permissions prévues pour chaque groupe.</p></div></details>
+<details name="lab"><summary><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m16 2 12 5v8c0 8-7 12-12 15C11 27 4 23 4 15V7Z"/><path d="m10 15 4 4 8-8"/></svg><span>Vérifier qui peut ouvrir une application<small>Microsoft Entra ID · MFA · SSO SAML</small></span></summary>
+<div class="case"><p><strong>Objectif.</strong> Vérifier qu’une application d’entreprise est accessible uniquement aux utilisateurs auxquels elle est attribuée.</p><p><strong>Mise en place.</strong> J’ai configuré l’authentification multifacteur pour un compte de test, puis la connexion unique SAML pour une application de démonstration.</p><p><strong>Résultat.</strong> Le compte de Léa a pu ouvrir l’application. Celui d’Hugo, sans attribution, a reçu un refus. Ces deux essais m’ont permis de vérifier la règle d’accès.</p></div></details>
+<details name="lab"><summary><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="11" y="3" width="10" height="7" rx="1"/><rect x="2" y="22" width="10" height="7" rx="1"/><rect x="20" y="22" width="10" height="7" rx="1"/><path d="M16 10v6M7 22v-6h18v6"/></svg><span>Relier deux réseaux virtuels<small>Cisco Packet Tracer · VLAN · Routage inter-VLAN</small></span></summary>
+<div class="case"><p><strong>Objectif.</strong> Permettre à un poste de joindre un serveur situé dans un autre VLAN.</p><p><strong>Mise en place.</strong> J’ai créé les VLAN 10 et 20, affecté les ports du commutateur, configuré une liaison trunk et mis en place le routage entre les deux réseaux.</p><p><strong>Vérification.</strong> Depuis le poste simulé, j’ai testé la passerelle puis l’accès au serveur distant. J’ai aussi examiné le trajet des paquets pour repérer les erreurs de configuration.</p></div></details>
+<details name="lab"><summary><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h26v6a3 3 0 0 0 0 6v6H3v-6a3 3 0 0 0 0-6ZM20 7v4m0 3v4m0 3v4"/></svg><span>Déployer GLPI <small>Projet prévu · GLPI · MariaDB · Catégories, SLA et formulaires</small></span></summary>
+<div class="case"><p>J’ai utilisé GLPI en stage pour traiter les tickets. Mon prochain projet consiste à installer une instance de test avec MariaDB, créer des catégories d’incidents, définir des délais de prise en charge et préparer des formulaires.</p><p><strong>Test prévu.</strong> Créer une demande depuis un formulaire, contrôler sa catégorie et son échéance, puis suivre son traitement jusqu’à la clôture.</p></div></details>
+</div>
+<section id="ressources" class="resource split"><div><div class="kicker">Ressources</div><h2>Procédures et scripts</h2></div>
+<div>
+<h3>Fiches de dépannage N1/N2</h3>
+<p>Deux fiches au format Markdown reprennent les contrôles à effectuer et les informations à consigner dans le ticket.</p>
+<p><a href="fiche-pret.md" download>Poste en panne et prêt de matériel (.md)</a></p>
+<p><a href="fiche-mecm.md" download>Diagnostic d’un déploiement MECM (.md)</a></p>
+<div class="timeline"><h3>Contrôler la version de 7-Zip</h3>
+<p>Cet exemple PowerShell reprend les vérifications du lab. Il lit la version de l’exécutable sous Windows lorsque le fichier est présent au chemin indiqué. Une installation dans un autre dossier demande d’adapter le chemin.</p>
+<pre><code>$chemin = 'C:\Program Files\7-Zip\7zFM.exe'
+if (Test-Path -LiteralPath $chemin -PathType Leaf -ErrorAction Stop) {
+    (Get-Item -LiteralPath $chemin -ErrorAction Stop).VersionInfo.FileVersion
+} else {
+    'Fichier introuvable dans ce dossier'
+}</code></pre>
+<p><a href="controle-7zip.ps1" download>Télécharger le script PowerShell (.ps1)</a></p>
+<p class="refs">Microsoft Learn, consulté le 21 décembre 2026 · <a href="https://learn.microsoft.com/fr-fr/powershell/module/microsoft.powershell.management/test-path?view=powershell-7.5">Test-Path</a> · <a href="https://learn.microsoft.com/fr-fr/powershell/module/microsoft.powershell.management/get-item?view=powershell-7.5">Get-Item</a> · <a href="https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.fileversioninfo.fileversion?view=net-10.0">FileVersion</a></p>
+</div></div></section>
+</div></section>
+<section class="wrap section split study" id="incident">
+<div><div class="kicker">Simulation de support</div><h2>Au Bar IT</h2></div>
+<div><h3>Un poste en panne avant une réunion</h3>
+<p>Le PC de Léa ne démarre plus. Elle a une réunion à 10&nbsp;h et doit accéder à ses dossiers partagés. Ma priorité est de lui permettre de reprendre son travail.</p>
+<p><strong>Remise en service.</strong> Je lui confie le poste de prêt PC-042. Elle ouvre sa session, vérifie l’accès à ses dossiers et confirme qu’elle peut travailler.</p>
+<p><strong>Suivi du parc.</strong> J’affecte le PC-042 à Léa dans l’inventaire et retire l’affectation du PC-017 en panne. Je consigne le prêt et le résultat des tests dans le ticket.</p>
+<p><strong>Suite de l’intervention.</strong> Léa peut rejoindre sa réunion. Le diagnostic du PC-017 reste à faire et le ticket reste ouvert pour le suivi du prêt.</p><p><a href="fiche-pret.md" download>Télécharger la fiche de prêt (.md)</a></p></div>
+</section>
+</main>
+<footer id="contact"><div class="wrap"><div><div class="kicker">Contact</div><h2>Disponible immédiatement</h2><p>Je recherche un poste de technicien support ou helpdesk en Île-de-France.<br>CDI, CDD ou intérim en DSI, en ESN ou dans le secteur public.</p><div class="contact-links"><a class="minor" href="mailto:mathys.icossie.it@gmail.com">mathys.icossie.it@gmail.com</a><a class="minor" href="https://github.com/mathys-icossie">Voir mon profil GitHub</a></div></div><a class="btn" href="https://www.linkedin.com/in/icossie-support-informatique"><svg aria-hidden="true"><use href="#linkedin"/></svg>Me contacter sur LinkedIn</a></div><p class="wrap privacy">Les projets techniques et les simulations utilisent des environnements de laboratoire et des comptes fictifs. Aucune donnée d’utilisateur ou de client de l’ANCV n’est présentée.</p></footer>
+</body></html>
